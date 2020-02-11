@@ -1,5 +1,5 @@
 # HTML
-** Browse through people page **
+**Browse through people page**
 ![HTML browse people page](https://i.imgur.com/S8kMr9k.png)
 
 ** Profile page (when user wants to see more) **
