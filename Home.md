@@ -11,3 +11,7 @@ Welcome to the bloktech wiki!
 * Desk research progressive enhancement
 * HTML/CSS/JavaScript breakdown
 * Estimated workload
+
+**Back end**
+* Boilerplate voor app opgezet
+* Modules voor job story toegevoegd
