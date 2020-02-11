@@ -1,6 +1,6 @@
 # HTML
 ** Browse through people page **
-> `<!DOCTYPE html>
+`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -39,7 +39,7 @@
 </html>`
 
 ** Profile page (when user wants to see more) **
-> `<!DOCTYPE html>
+`<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -87,7 +87,7 @@
 </html>`
 
 ** Liked people page **
-> `    <!DOCTYPE html>
+`<!DOCTYPE html>
     <html lang="en">
     <head>
         <meta charset="UTF-8">
