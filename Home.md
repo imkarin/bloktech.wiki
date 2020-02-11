@@ -2,15 +2,15 @@ Welcome to the bloktech wiki!
 
 ## Week 1
 **Project Tech**
-* Benchmark: competitive analysis
-* Moodboard voor concept
-* Style guide
-* Job stories
+* [Benchmark: competitive analysis](https://github.com/KarinMeijvogel/bloktech/wiki/Benchmark:-competitive-analysis)
+* [Moodboard voor concept](https://github.com/KarinMeijvogel/bloktech/wiki/Moodboard-concept)
+* [Style guide](https://github.com/KarinMeijvogel/bloktech/wiki/Style-guide)
+* [Job stories](https://github.com/KarinMeijvogel/bloktech/wiki/Job-stories)
 
 **Front end**
 * Desk research progressive enhancement
-* HTML/CSS/JavaScript breakdown
-* Estimated workload
+* [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
+* [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 
 **Back end**
 * Boilerplate voor app opgezet
