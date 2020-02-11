@@ -1,16 +1,16 @@
 # HTML
 ### Browse through people page
-Lijstpagina waar verschillende gebruikers worden weergegeven.
+The page where all possibly interesting users are listed.
 
 ![HTML browse people page](https://i.imgur.com/S8kMr9k.png)
 
 ### Profile page
-Profielpagina van een andere gebruiker, waar de user meer kan lezen over zijn/haar interesses en muziek.
+A person's profile page, where the user can read more about them and their music taste.
 
 ![HTML profile page](https://i.imgur.com/sb0rRBT.png)
 
 ### Liked people page
-Een lijst met de personen die je geliked hebt. Elk listitem hoort bij een persoon en leidt naar zijn/haar profiel en chat.
+A list of people liked by the user. Each list item is a person, and leads to their profile and chat together.
 
 ![HTML liked page](https://i.imgur.com/Rfk39jq.png)
 
@@ -20,15 +20,15 @@ Een lijst met de personen die je geliked hebt. Elk listitem hoort bij een persoo
 
 # CSS
 ### Browse through people page
-Lijstpagina waar verschillende gebruikers worden weergegeven.
+The page where all possibly interesting users are listed.
 
 
 ### Profile page
-Profielpagina van een andere gebruiker, waar de user meer kan lezen over zijn/haar interesses en muziek.
+A person's profile page, where the user can read more about them and their music taste.
 
 
 ### Liked people page
-Een lijst met de personen die je geliked hebt. Elk listitem hoort bij een persoon en leidt naar zijn/haar profiel en chat.
+A list of people liked by the user. Each list item is a person, and leads to their profile and chat together.
 
 
 ***
@@ -36,12 +36,12 @@ Een lijst met de personen die je geliked hebt. Elk listitem hoort bij een persoo
 
 # JavaScript
 ### Browse through people page
-JavaScript nodig die ervoor zorgt dat de personen die de gebruiker liket, uit de browse-list verdwijnen. Een eventlistener nodig om de like van de gebruiker te registreren.
+I'll need a JS eventlistener to register when the user likes a person. I'll also need JS to make sure the liked people disappear from the browsing list.
 
 
 ### Profile page
-Eventlistener nodig om de like van de gebruiker te registeren.
+Here I'll need a JS eventlistener to register when the user likes the person whose profile he's visiting.
 
 
 ### Liked people page
-JavaScript regelt dat de personen die de gebruiker geliked heeft, hier weergegeven worden. Ook een eventlistener om personen uit je liked-list te verwijderen.
+JS will make sure that all the people liked by the user will appear in this list. It will also remove people from this list through a delete button.
