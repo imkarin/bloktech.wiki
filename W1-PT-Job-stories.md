@@ -22,4 +22,4 @@
 ***
 
 ## Gekozen jobstory
-> ``Wanneer de gebruiker interesse heeft in een persoon, wil hij haar profiel uitgebreider kunnen bekijken en liken, zodat deze in een lijst met mijn liked personen komt te staan.``
+``Wanneer de gebruiker interesse heeft in een persoon, wil hij haar profiel uitgebreider kunnen bekijken en liken, zodat deze in een lijst met mijn liked personen komt te staan.``
