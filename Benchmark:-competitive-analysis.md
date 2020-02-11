@@ -2,90 +2,91 @@
 
 ## Bestaande datingsides
 ### e-Matching
-* Serieuze relaties
-* Strenge tone-of-voice
-* Gratis inschrijven, verschillende betaalde lidmaatschappen
+* Serious relationships
+* Strict tone-of-voice
+* Free registration, several paid memberships
 
 ### Tinder
-* Swipe-interacties
-* Speelse interactie en vormgeving
-* Voornamelijk gebaseerd op uiterlijk (en korte description)
-* Serieuze relaties en snelle dates
-* Gratis, extra opties tegen betaling
+* Swipe-interactions
+* Playful interaction and design
+* Mainly based on physical appearance (and a short description)
+* For both serious relationships and fast dates
+* Free, extra options after payment
 
 ### Inner circle
-* Alleen toegang door uitnodiging
-* Serieuze relaties
-* Georganiseerde IRL events
+* Only access is through invitations
+* Only for people considered successful or goodlooking by the community
+* Serious relationships
+* Organised IRL events
 
 ### Parship
-* Serieuze uitstraling
-* Op basis van 'persoonlijkheidstesten'
-* Prijzig
+* Serious appearance
+* Matches people based on 'personality tests'
+* Expensive
 
 ### Happn
-* Vind mensen waarbij je in de buurt bent geweest
-* Lijkt gratis
+* Find people you've met/been near to in real life
+* Seems to be free
 
 ### Lexa
-* Zoekcriteria voor je partner invullen
-* Swipen
-* Gratis, meer mogelijkheden tegen betaling
+* Fill in the criteria your partner has to meet
+* Swipe to like/dislike
+* Free, extra options after payment
 
 ### Ourtime
-* Zelfde als Lexa, voor 50+-ers
+* Same as Lexa, for people older than 50
 
 ### Pepper
-* Gebruikers maken collages van hun interesses
-* Gratis lid worden
-* Lijkt veel waarde te hechten aan veiligheid
+* Users make image collages of their interests
+* Free registration
+* Seems to be very focused on safety
 
 ### Zoosk
-* Gericht op chatten
-* Lijkt gratis
-* Inloggen met Facebook
+* Focused on chatting
+* Seems to be free
+* Login through Facebook
 
 ### Victoriamilan
-* Gericht op ouderen
-* Voor mensen geïnteresseerd in affaires
-* Gratis voor vrouwen, mannen moeten betalen voor functies
+* Focused on older people
+* For people interested in affairs
+* Free for women, men have to pay to use functions
 
-## Gebruikers
-### Intenties/doelen
-* Op zoek naar long-term, serieuze relatie
-* Op zoek naar snelle dates/one-nightstands
-* Op zoek naar vriendschappelijke relaties
+## Users
+### Intentions/goals
+* Looking for long term relationships
+* Looking for quick dates/one-nightstands
+* Looking for friendly relationships
 
-### Zoekgedrag 
-* Mannen op zoek naar vrouwen
-* Mannen op zoek naar mannen
-* Vrouwen op zoek naar mannen
-* Vrouwen op zoek naar mannen
-* Zoeken naar specifieke eigenschappen
-* Zoeken op basis van locatie/afstand
+### Searchbehaviour
+* Men looking for women
+* Men looking for men
+* Women looking for men
+* Women looking for women
+* Searching for specific characteristics
+* Searching based on location/distance
 
-### (Inter)acties
-* Account aanmaken/registeren
-* Profiel opmaken (naam, leeftijd, locatie, foto's, omschrijving etc.)
-* Zoeken naar personen/persoontypes
-* Browsen/swipen door personen
-* Accounts uitgebreid bekijken (foto's, beschrijving)
-* Account upgraden/betalen voor extra functies
-* Liken, geliked worden en matchen
-* Berichten ontvangen
-* Berichten verzenden
-* Foto's/video's/voiceberichten ontvangen
-* Foto's/video's/voiceberichten verzenden
-* (Video)bellen
+### (Inter)actions
+* Make an account/register
+* Fill in profile (name, age, location, photos, description etc.)
+* Searching for people
+* Browsing/swiping through people
+* Looking at detailed profile pages (photos, description)
+* Upgrading account/paying for extra functions
+* Liking, being liked and matching
+* Receiving messages
+* Sending messages
+* Receiving photos/videos/soundfiles
+* Sending photos/videos/soundfiles
+* (Video)calling
 
 ### Playful interactions
-* Liken
-* Swipen
-* Beoordelen/ratings
-* GIFs sturen en ontvangen
-* Games spelen
+* Liking
+* Swiping
+* Rating people
+* Receiving and sending GIFs
+* Playing games
 
 # Conclusie
-Uit het onderzoek blijkt dat mensen met elkaar _bonden_ op basis van verschillende onderwerpen. Waar Happn zich bijvoorbeeld richt op een gedeelde locatie, kijkt Parship weer naar persoonlijkheden op basis van tests. Er is dus steeds sprake van een gedeelde hobby, interesse, of andere overlappende karakteristieken.
+This research shows that people bond with each other based on different social aspects. Happn, for example, focuses on a shared location - while Parship looks at personality traits based on tests. A shared interest, hobby or other aspect seems to be the foundation for every match.
 
-Een onderwerp waarover mensen vaak met elkaar kunnen _bonden_ is muziek: samen luisteren, maken, concerten bezoeken en praten over artiesten is een goede manier om anderen te leren kennen. De muziek waar iemand naar luistert zegt ook iets over wat hem/haar bezighoudt en hoe hij zich voelt. Ik kies er daarom voor om een dating app te maken, waarbij mensen elkaar kunnen ontmoeten op basis van gedeelde muzieksmaak.
+A subject that people often bond over is music: listening together, making music together, attending concerts and talking about artists - these are all good ways to get to know one another. The music someone listens to says something about whats on their mind and how they're feeling. This is why I'm making a dating app, where people get to meet each other based on a similar music tastes.
