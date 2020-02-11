@@ -8,15 +8,11 @@ The HTML setup of this feature is fairly simple, it requires three pages:
 
 All these pages mainly consist of text and image elements, and can be made quickly. Therefore the estimated time for the HTML is 10:00h.
 
-(Image htmlbreakdown)
-
 
 # CSS
 _Estimated time 10:00h_
 
 The CSS can vary in complexity, depending on how much extra time I have to work on it. The basic setup and styling will take approximately 10:00h.
-
-(Image cssbreakdown)
 
 
 # JavaScript
@@ -29,4 +25,4 @@ Javascript will be the most complex part of the feature and will take the most t
 
 All in all I think this will take approximately 55:00h to complete.
 
-(Image jsbreakdown)
+For more information, see the [breakdown page](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown).
