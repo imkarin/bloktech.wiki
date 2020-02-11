@@ -21,5 +21,5 @@
 
 ***
 
-## Gekozen jobstory
+## Gekozen job story
 ``Wanneer de gebruiker interesse heeft in een persoon, wil hij haar profiel uitgebreider kunnen bekijken en liken, zodat deze in een lijst met zijn liked personen komt te staan.``
