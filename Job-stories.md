@@ -1,25 +1,25 @@
-### Eerste gebruik
-* De gebruiker wil een account aanmaken door middel van telefoonnummer of email, zodat hij gebruik kan maken van de app.
-* De gebruiker wil zijn telefoonnummer of email verifiëren.
+### First use
+* When the user visits the app for the first time, he wants to make an account through phonenumber or email, so he can use the app.
+* When the user is done signing up, he wants to verify his phonenumber or email, so he can use the functionalities of the app.
 
-### Eigen profiel
-* De gebruiker wil een profielfoto uploaden, om een indruk van zijn uiterlijk te geven aan anderen.
-* De gebruiker wil een naam en omschrijving toevoegen aan zijn profiel, zodat mensen zijn naam weten tijdens het chatten.
-* De gebruiker wil zijn favoriete bands/artiesten op zijn profiel weergeven, zodat mensen zijn muzieksmaak kunnen zien.
+### Profile
+* When setting up his profile, the user wants to upload pictures of himself, to give others an impression of his appearance.
+* When setting up his profile, the user wants to add a name and description, so people know who they're talking to when they're chatting with him.
+* When setting up his profile, the user wants to display his favourite artists/bands on his profile, so that people can get an impression of his music taste.
 
-### Matches zoeken
-* De gebruiker wil browsen door de andere personen, om een match te vinden die bij hem past.
-* De gebruiker wil kunnen filteren op geslacht en leeftijd, om een match te vinden die bij zijn voorkeuren past.
-* De gebruiker wil de profielen van mogelijke matches uitgebreider kunnen bekijken, om te zien of zij een klik zullen hebben.
-* De gebruiker wil personen kunnen weg swipen/verwijderen uit de lijst, wanneer hij geen interesse heeft.
-* Wanneer de gebruiker interesse heeft in een persoon, wil hij haar profiel uitgebreider kunnen bekijken en liken, zodat deze in een lijst met mijn liked personen komt te staan.
+### Finding matches
+* When the user wants to meet new people, he wants to browse through people with similar music tastes, to find a match with someone he might like.
+* When browsing through people, the user wants to be able to filter ages and genders, so he can find someone who matches his preferences.
+* When browsing through people, the user wants to be able to click on profiles to read more about a person he's interested in, to see if they'll have a click.
+* When browsing through people, the user wants to be able to remove people from the list who he's not interested in, so he can focus on the people that do interest him.
+* When the user is interested in a person, he wants to be able to look at their profile and like it, so that this person gets added to his 'liked people' list.
 
-### Na het matchen
-* De gebruiker wil berichten kunnen versturen en ontvangen, om zijn mogelijke concertbuddy beter te leren kennen.
-* De gebruiker wil media (foto's, video's, geluidsfragmenten) kunnen versturen en ontvangen, om bijvoorbeeld beelden van eerdere concerten te laten zien.
-* De gebruiker wil anderen kunnen verwijderen of blokkeren, om ongewenst contact te vermijden.
+### After matching
+* The user wants to be able to send and receive messages, to get to know his match better.
+* The user wants to be able to send and receive media (photos, videos and soundfiles), to support the conversation he's having with his match.
+* The user wants to be able to delete or block people, to avoid unwanted contact.
 
 ***
 
 ## Gekozen job story
-``Wanneer de gebruiker interesse heeft in een persoon, wil hij haar profiel uitgebreider kunnen bekijken en liken, zodat deze in een lijst met zijn liked personen komt te staan.``
+`When the user is interested in a person, he wants to be able to look at their profile and lke it, so that this person gets added to his 'liked people' list.`
