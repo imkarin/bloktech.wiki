@@ -16,7 +16,7 @@
 ## Icons
 > Icon styling
 
-![icons](i.imgur.com/r2qlkHs.png)
+![icons](https://i.imgur.com/r2qlkHs.png)
 
 
 ## Visuals and photography
