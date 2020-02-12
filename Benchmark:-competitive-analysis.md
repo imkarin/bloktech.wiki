@@ -1,12 +1,10 @@
-# Introduction
+## Introduction
 To get an idea of the current dating app field, I'll analyse some of the most popular dating apps at the moment. I'll look into the following points:
 * User intentions/goals
 * User (inter)actions
 * Pros and cons
 
-***
-
-# Existing dating apps
+## Existing dating apps
 First, an overview of the apps I'll be analysing:
 
 `1. e-Matching` 
@@ -148,7 +146,7 @@ Happn lets people meet each other based on a shared location. When people have b
 * Users can see you in real life
 
 
-# Conclusion
+## Conclusion
 This research shows that people bond with each other based on different social aspects. Happn, for example, focuses on a shared location - while Parship looks at personality traits based on tests. A shared interest, hobby or other aspect seems to be the foundation for every match.
 
 A subject that people often bond over is music: listening together, making music together, attending concerts and talking about artists - these are all good ways to get to know one another. The music someone listens to says something about whats on their mind and how they're feeling. This is why I'm making a dating app, where people get to meet each other based on a similar music tastes.
