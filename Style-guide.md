@@ -6,9 +6,9 @@
 ![color palette](https://www.xn--nosotros-los-diseadores-8hc.com/wp-content/uploads/2019/10/beautiful-color-gradient-palettes-3.jpg)
 
 ## Fonts
-> Sansita for main headings, Roboto for smaller headings (<h3) and plain text.
+> Sansita for main headings, Roboto for smaller headings (<H3) and plain text.
 
-![fonts](https://i.imgur.com/4sPiaDv.png)
+![fonts](https://i.imgur.com/gLe2pjf.png)
 
 ## Icons
 
