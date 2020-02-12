@@ -32,10 +32,14 @@ The CSS for all three pages is very similar. The breakdown looks something like 
 ### Browse through people page
 I'll need a JS eventlistener to register when the user likes a person. I'll also need JS to make sure the liked people disappear from the browsing list.
 
+![js browsing page](https://i.imgur.com/vtaIcc3.png)
 
 ### Profile page
 Here I'll need a JS eventlistener to register when the user likes the person whose profile he's visiting.
 
+![js liking people](https://i.imgur.com/Fl1nf0g.png)
 
 ### Liked people page
-JS will make sure that all the people liked by the user will appear in this list. It will also remove people from this list through a delete button.
+JS will make sure that all the people liked by the user will appear in this list.
+
+![js likedpage](https://i.imgur.com/67Sj17V.png)
