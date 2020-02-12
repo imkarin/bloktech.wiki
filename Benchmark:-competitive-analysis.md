@@ -4,6 +4,8 @@ To get an idea of the current dating app field, I'll analyse some of the most po
 * User (inter)actions
 * Pros and cons
 
+***
+
 # Existing dating apps
 First, an overview of the apps I'll be analysing:
 
