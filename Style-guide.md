@@ -1,7 +1,9 @@
 ## Logo('s)
 >Logo for the Wavy app
 
+
 ![logo](https://i.imgur.com/3AHNpkb.png)
+
 
 ## Color palette
 > Blue and purple color palette
