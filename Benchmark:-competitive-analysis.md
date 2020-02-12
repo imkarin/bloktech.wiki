@@ -7,11 +7,11 @@ To get an idea of the current dating app field, I'll analyse some of the most po
 
 ## Existing dating apps
 First, an overview of the apps I'll be analysing:
-`1. e-Matching
-2. Tinder
-3. Inner circle
-4. Parship
-5. Happn`
+`1. e-Matching`
+`2. Tinder`
+`3. Inner circle`
+`4. Parship`
+`5. Happn`
 
 ## e-Matching
 E-Matching is a dating site for people interested in serious relationships. The app is mainly used by (older) adults and has a fairly strict tone-of-voice. Registration is free, but there are several paid memberships.
