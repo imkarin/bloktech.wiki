@@ -1,11 +1,10 @@
-#  Benchmark: competitive analysis
-## Introduction
+# Introduction
 To get an idea of the current dating app field, I'll analyse some of the most popular dating apps at the moment. I'll look into the following points:
 * User intentions/goals
 * User (inter)actions
 * Pros and cons
 
-## Existing dating apps
+# Existing dating apps
 First, an overview of the apps I'll be analysing:
 
 `1. e-Matching` 
