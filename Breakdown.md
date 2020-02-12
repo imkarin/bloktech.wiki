@@ -19,16 +19,7 @@ A list of people liked by the user. Each list item is a person, and leads to the
 
 
 # CSS
-### Browse through people page
-The browsing page is where all possibly interesting users are listed.
-
-### Profile page
-A person's profile page, where the user can read more about them and their music taste.
-
-### Liked people page
-The liked people page contains a list of the people liked by the user.
-
-The CSS for all these pages is very similar. The breakdown looks something like this:
+The CSS for all three pages is very similar. The breakdown looks something like this:
 
 ![css profile liked people and browsing page](https://i.imgur.com/3YpdKwH.png)
 
