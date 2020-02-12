@@ -22,4 +22,4 @@
 ***
 
 ## Gekozen job story
-`When the user is interested in a person, he wants to be able to look at their profile and lke it, so that this person gets added to his 'liked people' list.`
+`When the user is interested in a person, he wants to be able to look at their profile and like it, so that this person gets added to his 'liked people' list.`
