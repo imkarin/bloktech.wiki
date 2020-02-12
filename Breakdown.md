@@ -19,16 +19,13 @@ A list of people liked by the user. Each list item is a person, and leads to the
 
 
 # CSS
-### Browse through people page
-The page where all possibly interesting users are listed.
+### Browse through people page & Liked people page
+The browsing page is where all possibly interesting users are listed. The liked people page contains a list of the people liked by the user.
 
+![css liked people and browsing page](https://i.imgur.com/3YpdKwH.png)
 
 ### Profile page
 A person's profile page, where the user can read more about them and their music taste.
-
-
-### Liked people page
-A list of people liked by the user. Each list item is a person, and leads to their profile and chat together.
 
 
 ***
