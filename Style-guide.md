@@ -14,5 +14,9 @@
 ![fonts](https://i.imgur.com/j8tADXe.png)
 
 ## Icons
+> Icon styling
+
+![icons](i.imgur.com/r2qlkHs.png)
+
 
 ## Visuals and photography
