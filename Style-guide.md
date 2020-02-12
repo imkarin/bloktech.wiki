@@ -8,7 +8,7 @@
 ## Fonts
 > Sansita for main headings, Roboto for smaller headings (<H3) and plain text.
 
-![fonts](https://i.imgur.com/gLe2pjf.png)
+![fonts](https://i.imgur.com/j8tADXe.png)
 
 ## Icons
 
