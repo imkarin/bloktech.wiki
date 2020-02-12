@@ -20,4 +20,4 @@
 
 
 ## Visuals and photography
-![concert crowd](https://images.unsplash.com/photo-1571575522341-be760794a35b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=334&q=80)
+![concert crowd](https://images.unsplash.com/photo-1571575522341-be760794a35b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=334&q=80) ![girl pfp](https://i.imgur.com/8lMchvf.png) ![guy pfp](https://i.imgur.com/nPHSrHG.png)
