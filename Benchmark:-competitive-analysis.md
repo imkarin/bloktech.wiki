@@ -17,10 +17,10 @@ First, an overview of the apps I'll be analysing:
 ## e-Matching
 E-Matching is a dating site for people interested in serious relationships. The app is mainly used by (older) adults and has a fairly strict tone-of-voice. Registration is free, but there are several paid memberships.
 
-## User intentions/goals
+### User intentions/goals
 * Looking for long term relationships
 
-## User (inter)actions
+### User (inter)actions
 * Make an account/register
 * Fill in profile (name, age, photos, description)
 * Searching for people
@@ -31,7 +31,7 @@ E-Matching is a dating site for people interested in serious relationships. The 
 * Receiving messages
 * Sending messages
 
-## Pros and cons
+### Pros and cons
 **Pros** 
 * Free registration
 * Only people who are looking for something serious
@@ -40,15 +40,15 @@ E-Matching is a dating site for people interested in serious relationships. The 
 * You need a paid membership for most of the functionalities
 
 
-### Tinder
+## Tinder
 Tinder is a free dating app mainly focused on a young-adult audience. Most users are between 16 and 30 years old, and their intentions vary. The app is playful in interaction and design, and has a membership option that comes with extra functionalities. 
 
-## User intentions/goals
+### User intentions/goals
 * Looking for fast dates
 * Looking for long term relationships
 * Looking for friendly relationships
 
-## User (inter)actions
+### User (inter)actions
 * Make an account/register
 * Fill in profile (name, age, photos, description, location, Spotify)
 * Swipe through people
@@ -58,7 +58,7 @@ Tinder is a free dating app mainly focused on a young-adult audience. Most users
 * Receiving messages
 * Sending messages
 
-## Pros and cons
+### Pros and cons
 **Pros** 
 * Many users/people to choose match with
 * Suitable for different kinds of relationships
@@ -69,14 +69,14 @@ Tinder is a free dating app mainly focused on a young-adult audience. Most users
 * Focuses a lot on physical appearance
 
 
-### Inner circle
+## Inner circle
 Inner Circle is an invitation-only dating app that focuses a lot on successful, goodlooking people. Once invited, registration is free. The community organises many IRL events where people can meet face to face. 
 
-## User intentions/goals
+### User intentions/goals
 * Looking for long term relationships
 * Meeting succesful/goodlooking individuals
 
-## User (inter)actions
+### User (inter)actions
 * Get an invitation
 * Make an account
 * Fill in profile (name, age, photos, description)
@@ -87,7 +87,7 @@ Inner Circle is an invitation-only dating app that focuses a lot on successful, 
 * Receiving messages
 * Sending messages
 
-## Pros and cons
+### Pros and cons
 **Pros** 
 * The invitation-only aspect only allows serious people to enter the app
 * Organised IRL events make it safe to meet up with others
@@ -96,13 +96,13 @@ Inner Circle is an invitation-only dating app that focuses a lot on successful, 
 * You can't enter the community without an invitation
 
 
-### Parship
+## Parship
 Parship is a dating community for serious relationships. It focuses a lot on personality, rather than appearance. Registration is paid and quite expensive.
 
-## User intentions/goals
+### User intentions/goals
 * Looking for serious relationships
 
-## User (inter)actions
+### User (inter)actions
 * Make an account/payment
 * Fill in profile (name, age, photos, description)
 * Fill in personality test
@@ -112,7 +112,7 @@ Parship is a dating community for serious relationships. It focuses a lot on per
 * Receiving messages
 * Sending messages
 
-## Pros and cons
+### Pros and cons
 **Pros** 
 * All users have the same goals: looking for a serious relationship
 * You're not being judged solely based on your appearance
@@ -122,15 +122,15 @@ Parship is a dating community for serious relationships. It focuses a lot on per
 * It's not proven that the personality test is valid
 
 
-### Happn
+## Happn
 Happn lets people meet each other based on a shared location. When people have been nearby each other in real life, they will appear in each other's app, where they can chat. Registration seems free.
 
-## User intentions/goals
+### User intentions/goals
 * Looking for serious relationships
 * Looking for quick dates
 * Looking for friendly interaction
 
-## User (inter)actions
+### User (inter)actions
 * Make an account/register
 * Fill in profile (name, age, photos, description)
 * Browsing through people that you share a location with
@@ -138,7 +138,7 @@ Happn lets people meet each other based on a shared location. When people have b
 * Receiving messages
 * Sending messages
 
-## Pros and cons
+### Pros and cons
 **Pros** 
 * You might immediately see the person you're talking to in real life
 * Free to use
