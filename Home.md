@@ -15,3 +15,14 @@ Welcome to the bloktech wiki!
 **Back end**
 * Setup the boilerplate for the dating app
 * Added and tested several NPM modules
+
+## Week 2
+**Project Tech**
+* Chosen job story & wireflow
+
+**Front end**
+* Started setting up a code plan
+
+**Back end**
+* Setup Express server for the dating app
+* Installed EJS and tested out its functionalities
