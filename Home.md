@@ -13,5 +13,5 @@ Welcome to the bloktech wiki!
 * [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 
 **Back end**
-* Boilerplate voor app opgezet
-* Modules voor job story toegevoegd
+* Setup the boilerplate for the dating app
+* Added and tested several NPM modules
