@@ -25,4 +25,4 @@ Welcome to the bloktech wiki!
 
 **Back end**
 * Setup Express server for the dating app
-* Installed EJS and tested out its functionalities
+* Installed and implemented EJS
