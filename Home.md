@@ -10,7 +10,7 @@ Welcome to the bloktech wiki!
 **Front end**
 * Desk research progressive enhancement
 * [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
-* [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
+* [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Estimated-Workload-(FE))
 
 **Back end**
 * Setup the boilerplate for the dating app
