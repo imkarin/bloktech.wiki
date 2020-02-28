@@ -7,6 +7,7 @@ Setup as extension in your editor, or as npm script in your package.json. You ca
 
 ### Comparison JavaScript linters
 **JSLint**
+
 Pros:
 * Comes configured and good to go (with own set of rules)
 
@@ -17,6 +18,7 @@ Cons:
 * Undocumented features
 
 **JSHint**
+
 Pros:
 * Supports config file, easier in large projects
 * Most settings can be changed
@@ -28,6 +30,7 @@ Cons:
 * No custom rule support
 
 **JSCS**
+
 Pros:
 * Supports custom reporters (easier to integrate with other tools)
 * Presets and ready-made config files available
@@ -39,6 +42,7 @@ Cons:
 * Runs slowly, but this is not very noticable in use.
 
 **ESLint**
+
 Pros:
 * Very flexible: rules can be turned on/off, and have extra & tweakable settings
 * Extensible, many available plugins
