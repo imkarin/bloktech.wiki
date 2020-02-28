@@ -17,3 +17,5 @@
 
 ***
 **Back end**
+1. [Research: templating engines](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-templating-engine)
+2. [Research: npm packages]()
