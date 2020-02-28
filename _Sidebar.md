@@ -3,7 +3,7 @@
 2. [Moodboard concept](https://github.com/KarinMeijvogel/bloktech/wiki/Moodboard-concept)
 3. [Style guide](https://github.com/KarinMeijvogel/bloktech/wiki/Style-guide)
 4. [Job stories](https://github.com/KarinMeijvogel/bloktech/wiki/Job-stories)
-5. [Chosen job story & wireflow]()
+5. Chosen job story & wireflow
 6. [Static prototype & feedback](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 
