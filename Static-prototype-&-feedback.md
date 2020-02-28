@@ -1,5 +1,5 @@
 ## Static prototype
-Find the static prototype made in week 2-3 [here]().
+Find the static prototype made in week 2-3 [here](https://github.com/KarinMeijvogel/bloktech/tree/master/projecttech/week2/staticprototype).
 
 ## Feedback
 Tops
