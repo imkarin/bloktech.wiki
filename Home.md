@@ -31,7 +31,7 @@ Welcome to the bloktech wiki!
 **Back end**
 * Setup Express server for the dating app
 * Installed and implemented EJS
-* (Research: template engine)[https://github.com/KarinMeijvogel/bloktech/wiki/Research:-templating-engine]
+* [Research: template engine])https://github.com/KarinMeijvogel/bloktech/wiki/Research:-templating-engine)
 * Research: npm packages
 
 ## Week 3
