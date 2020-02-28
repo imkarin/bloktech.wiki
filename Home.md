@@ -22,7 +22,7 @@ Welcome to the bloktech wiki!
 * [Static prototype & feedback](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 **Front end**
-* Started setting up a code plan
+* Started setting up a code plan (progressive enhancement)
 
 **Back end**
 * Setup Express server for the dating app
