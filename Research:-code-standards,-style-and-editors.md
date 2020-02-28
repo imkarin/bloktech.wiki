@@ -86,5 +86,14 @@ Sources:
 * https://github.com/airbnb/javascript/blob/master/README.md#arrow-functions
 
 
-
 ## Code editors
+**Sublime**
+* Price:
+* Pros:
+* Cons:
+* Tools that integrate with this editor: 
+
+
+Sources:
+* https://stackshare.io/stackups/atom-vs-sublime-text-vs-visual-studio-code
+* https://www.codementor.io/@mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7
