@@ -57,3 +57,28 @@ Sources:
 * https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
 
 ## Extensions
+As I've decided to use Visual Studio Code, I've looked into the most popular extensions for this code editor.
+
+### Beautify
+Beautify makes sure your code (HTML, CSS, Sass, javascript, JSON) is written in a consistent style, that you can modify to your liking. It also enables using the js-beautify extension in VSCode.
+
+### GitLens
+GitLens is one of the most popular VSCode extensions, and very useful for Git projects with more than one contributor. It's functionalities include:
+* Current Line Blame, see exactly who wrote which lines in the code, and when.
+* Git Code Lens, adds Git authorship info to the top of the file and code blocks.
+* Status bar blame.
+* Git blame hovers over current line.
+* Side bar with useful info (commits, etc.)
+* Very visual user settings that are easy to customize and change.
+
+### 30 seconds of code
+30SOC is an extension that provides short JavaScript snippets that you can understand in 30 seconds or less. The snippets get presented to you as a suggestion, prefixed by 30s_. They are written in ES6 and use the fat arrow syntax.
+
+### Bracket Pair Colorizer
+This simple extension makes it easy to see which brackets are paired, by giving them the same color.
+
+### Auto close tag
+Automatically adds the HTML/XML closing tag, making the workflow faster.
+
+### Auto rename tag
+This extension automatically renames the paired HTML/XML tag. This prevents user errors and makes the workflow a lot faster.
