@@ -34,8 +34,8 @@ Welcome to the bloktech wiki!
 
 ## Week 3
 **Project Tech**
-* Research: code standards, style and editors
-* Research: linters and extensions
+* [Research: code standards, style and editors](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-code-standards,-style-and-editors)
+* [Research: linters and extensions](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-linters-&-extensions)
 
 **Front end**
 
