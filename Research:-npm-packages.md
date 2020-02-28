@@ -1,0 +1,1 @@
+Comparing different npm packages that might be useful for a liking-function. Essentially, I'm looking for packages that help me store and retrieve objects from an array and load these objects into the HTML page.
