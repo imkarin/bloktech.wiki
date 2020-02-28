@@ -12,6 +12,7 @@ Welcome to the bloktech wiki!
 * [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 * [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Estimated-Workload-(FE))
 * [Excercise: Elements by tag bame](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week1)
+* Summary Eloquent JS (ch. 13 & 14)
 
 **Back end**
 * Setup the boilerplate for the dating app
@@ -23,7 +24,9 @@ Welcome to the bloktech wiki!
 * [Static prototype & feedback](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 **Front end**
-* Started setting up a code plan (progressive enhancement)
+* Wrote a code plan (progressive enhancement)
+* Excercise: Mouse trail
+* Summary Eloquent JS (ch. 15 & 18)
 
 **Back end**
 * Setup Express server for the dating app
