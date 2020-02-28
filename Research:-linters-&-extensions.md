@@ -56,6 +56,8 @@ Sources:
 * https://www.sitepoint.com/comparison-javascript-linting-tools/
 * https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
 
+***
+
 ## Extensions
 As I've decided to use Visual Studio Code, I've looked into the most popular extensions for this code editor.
 
