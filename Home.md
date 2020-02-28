@@ -11,6 +11,7 @@ Welcome to the bloktech wiki!
 * Desk research progressive enhancement
 * [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 * [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Estimated-Workload-(FE))
+* [Excercise: Elements by tag bame](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week1)
 
 **Back end**
 * Setup the boilerplate for the dating app
@@ -27,3 +28,14 @@ Welcome to the bloktech wiki!
 **Back end**
 * Setup Express server for the dating app
 * Installed and implemented EJS
+
+## Week 3
+**Project Tech**
+* Research: code standards, style and editors
+* Research: linters and extensions
+
+**Front end**
+
+**Back end**
+* Research: template engine 
+* Research: npm packages
