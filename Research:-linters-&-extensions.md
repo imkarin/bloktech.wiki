@@ -5,9 +5,7 @@ Checkout Typescript.
 Setup as extension in your editor, or as npm script in your package.json. You can also do both (recommended).
 
 
-### Comparison JavaScript linters
-**JSLint**
-
+### JSLint
 Pros:
 * Comes configured and good to go (with own set of rules)
 
@@ -17,8 +15,7 @@ Cons:
 * No option to add custom rules
 * Undocumented features
 
-**JSHint**
-
+### JSHint
 Pros:
 * Supports config file, easier in large projects
 * Most settings can be changed
@@ -29,8 +26,7 @@ Cons:
 * Has an enforcing and relaxing option, which can be confusing
 * No custom rule support
 
-**JSCS**
-
+### JSCS
 Pros:
 * Supports custom reporters (easier to integrate with other tools)
 * Presets and ready-made config files available
@@ -41,8 +37,7 @@ Cons:
 * Only detects coding violations, not potential bugs (like unused vars etc.)
 * Runs slowly, but this is not very noticable in use.
 
-**ESLint**
-
+### ESLint
 Pros:
 * Very flexible: rules can be turned on/off, and have extra & tweakable settings
 * Extensible, many available plugins
@@ -57,6 +52,8 @@ Cons:
 
 ESLint seems to be the most useful for this dating app project. It's a very flexible linter with many advantages and very few, small disadvantages. It's also very clear and easy to use, which comes in hand as I'm only a beginner.
 
-Sources: https://www.sitepoint.com/comparison-javascript-linting-tools/
+Sources:
+* https://www.sitepoint.com/comparison-javascript-linting-tools/
+* https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
 
 ## Extensions
