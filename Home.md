@@ -19,6 +19,7 @@ Welcome to the bloktech wiki!
 ## Week 2
 **Project Tech**
 * Chosen job story & wireflow
+* Static prototype & feedback
 
 **Front end**
 * Started setting up a code plan
