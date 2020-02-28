@@ -87,12 +87,29 @@ Sources:
 
 
 ## Code editors
-**Sublime**
-* Price:
-* Pros:
-* Cons:
-* Tools that integrate with this editor: 
+**VSCode**
+* Price: Free
+* Pros: Powerful multilanguage IDE, fast, supports Typescript and IntelliSense, built-in terminal, embedded Git control
+* Cons: Slow launch time, memory hog, code check not powerful 
+* Tools that integrate with this editor: GitHub, .NET Core, Microsoft...
 
+
+**Sublime**
+* Price: $70, free trial
+* Pros: Lightweight, plugins, super fast
+* Cons: Tough to learn, not beginner-friendly, many plugins doing the same thing, no Git support
+* Tools that integrate with this editor: .NET Core, Grails, WakaTime...
+
+
+**Atom**
+* Price: Free
+* Pros: Open Source, hackable, many packages
+* Cons: Slow with big projects, high memory usage, slows down with plugins
+* Tools that integrate with this editor: GitHub, WakaTime, TSLint...
+
+Several alternative text editors are Sublime, cell, Vim, Notepad++, Codeshare.io etc.
+
+For this project, I choose to use the code editor VSCode. This appears to be the most beginner friendly code editor with a decent amount of functionalities and extensions. It also supports GitHub, which is essential during this (partially team)project.
 
 Sources:
 * https://stackshare.io/stackups/atom-vs-sublime-text-vs-visual-studio-code
