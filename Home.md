@@ -25,7 +25,7 @@ Welcome to the bloktech wiki!
 
 **Front end**
 * Wrote a code plan (progressive enhancement)
-* Excercise: Mouse trail
+* [Excercise: Mouse trail](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week2/homework)
 * Summary Eloquent JS (ch. 15 & 18)
 
 **Back end**
