@@ -16,7 +16,8 @@ The browse page displays all people available for browsing and (dis)liking. If o
 * The main gets some padding, so there will be some distance between all elements and the edge of the page.
 
 ### Adding JavaScript
-The user cards are now 'stacked', like a pile of cards IRL. After the user clicks like or dislike on a specific person, their details disappear and get replaced with the next person's details.
+* The user cards are now 'stacked', like a pile of cards IRL. After the user clicks like or dislike on a specific person, their details disappear and get replaced with the next person's details.
+* The current page is highlighted in the navbar.
 
 
 # Profilepage
@@ -55,3 +56,4 @@ Adding CSS to this page will make it a lot easier to use:
 
 ### Adding JavaScript
 * New people in the likedlist will have a little colored dot next to their profile picture, until the chat has been opened for the first time.
+* The current page is highlighted in the navbar.
