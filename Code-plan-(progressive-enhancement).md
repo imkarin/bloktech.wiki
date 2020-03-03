@@ -18,7 +18,6 @@ The browse page displays all people available for browsing and (dis)liking. If o
 ## Adding JavaScript
 The user cards are now 'stacked', like a pile of cards IRL. After the user clicks like or dislike on a specific person, their details disappear and get replaced with the next person's details.
 
-***
 
 # Profilepage
 ## HTML only
@@ -36,7 +35,6 @@ The profile page will look similar to a list item in the browse page, except for
 ## Adding JavaScript
 Javascript will register the user's (dis)like on a profilepage, and return them to the browsepage.
 
-***
 
 # Likedpage
 ## HTML only
