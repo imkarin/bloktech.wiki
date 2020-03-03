@@ -33,8 +33,8 @@ The profile page will look similar to a list item in the browse page, except for
 * The 'favourite artists' section is now horizontally scrollable, with round pictures and the artist names underneath each picture.
 
 ### Adding JavaScript
-Javascript will register the user's (dis)like on a profilepage, and return them to the browsepage.
-
+* Javascript will register the user's (dis)like on a profilepage, and return them to the browsepage.
+* When the user likes a new person, a little colored dot appears next to the 'liked people' button in the navigation bar.
 
 # Likedpage
 ### HTML only
@@ -54,4 +54,4 @@ Adding CSS to this page will make it a lot easier to use:
 * The 'remove' button appears after clicking someone's profile picture.
 
 ### Adding JavaScript
-No added functionalities.
+* New people in the likedlist will have a little colored dot next to their profile picture, until the chat has been opened for the first time.
