@@ -24,7 +24,7 @@ Welcome to the bloktech wiki!
 * [Static prototype & feedback](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 **Front end**
-* Wrote a code plan (progressive enhancement)
+* [Wrote a code plan (progressive enhancement)](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement))
 * [Excercise: Mouse trail](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week2/homework)
 * Summary Eloquent JS (ch. 15 & 18)
 
