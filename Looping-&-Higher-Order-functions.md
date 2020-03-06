@@ -1,4 +1,4 @@
-## Looping
+# Looping
 Loops are a way to do something repeatedly. By iterating through a loop, you can run a piece of code as many times as you want. There are different types of iteration, as described below.
 
 ### **for statement**
@@ -66,7 +66,7 @@ A for... in/of statement creates a loop iterating over iterable objects. This in
 
 Source: [Loops and iteration (Mozilla)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
 
-## Higher Order functions
+# Higher Order functions
 Functions are values, which means they can be passed as values or assigned to variables. Higher order functions take other functions as their arguments, or return them as their results. This has several useful advantages:
 
 * Abstraction: your code is easier to read and understand by other developers.
