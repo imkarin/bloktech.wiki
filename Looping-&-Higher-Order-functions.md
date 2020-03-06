@@ -115,7 +115,7 @@ let minGrade = grades => (
     Math.min(...grades.map(student => student.grade))
 )
 ```
-Example from dev.to, linked in sources down below.
+_Example from dev.to, linked in sources down below._
 
 Sources:
 * [Eloquent JS, chapter 5](https://eloquentjavascript.net/05_higher_order.html)
