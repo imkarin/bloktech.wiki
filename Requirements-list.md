@@ -14,7 +14,7 @@ This job story contains several functionalities that need to be built:
 In this case we're building a project for no specific company or client. Therefore there are no business requirements.
 
 ## User requirements
-** Must haves **
+**Must haves**
 * The user wants to be able to quickly navigate to a person's profile, to read more about them.
 * The user wants to be able to quickly close a person's profile and return to the browse page.
 * The user wants to be able to like people immediately, without viewing their (detailed) profile page.
@@ -22,28 +22,28 @@ In this case we're building a project for no specific company or client. Therefo
 * The user wants to be able to see which people liked him back.
 * The user wants to be able to delete people from his liked list.
 
-** Should have **
+**Should have**
 * The user wants to be able to like people while viewing their (detailed) profile page.
 * The user wants to get a notification when people in his liked list have liked him back.
 
-** Could have **
+**Could have**
 * The user wants to be redirected to the browse page, after (dis)liking a person via their profile page.
 
-** Would have **
+**Would have**
 * The user wants to be able to swipe a person's profile (card) out of the view, to see the next person.
 * The user wants to be able to double tap to like a person's profile.
 
 ## Technical requirements
-** Must have **
+**Must have**
 * The app has to have a list with all users.
 * The app has to have a 'liked people' list for every user, to display on the liked page.
 * The app has to have a 'disliked people' list for every user, so these people won't be showed to the user anymore.
 
-** Should have **
+**Should have**
 * The app has to check if two people like each other, by comparing their 'liked people' list.
 
-** Could have **
+**Could have**
 * The app could prioritize showing people that have liked the user, so he can like them back and find matches faster.
 
-** Would have **
+**Would have**
 * The app could prioritize showing people that are similar to people he's already liked.
