@@ -38,8 +38,12 @@ Welcome to the bloktech wiki!
 **Project Tech**
 * [Research: code standards, style and editors](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-code-standards,-style-and-editors)
 * [Research: linters and extensions](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-linters-&-extensions)
-* Made the prototype partially dynamic. [Read the feedback.](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
+* Made the prototype partially dynamic. [Read feedback.](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 **Front end**
 
 **Back end**
+
+## Week 4
+**Project Tech**
+* [Requirements list](https://github.com/KarinMeijvogel/bloktech/wiki/Requirements-list)
