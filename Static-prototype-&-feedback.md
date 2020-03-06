@@ -17,3 +17,4 @@ In week 3-4 I started making the prototype dynamic: rendering user data (like pr
 
 ### Peer feedback
 * Right now, the people liked by the user immediately appear in the 'liked list' as (active) chats, even though the other person might not have liked the user back yet. Maybe display some 'pending' and 'rejected' likes.
+* 'Browsing' people sounds kind of odd, think of a different title for this page.
