@@ -55,7 +55,7 @@ continue [label];
 The continue statement is used to restart a loop. It can be placed inside a loop, or a label can be specified after it.
 
 
-**for... in and for... of statements**
+### **for... in/of statements**
 ```
 for (variable in object)
   statement
