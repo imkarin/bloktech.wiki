@@ -41,8 +41,12 @@ Welcome to the bloktech wiki!
 * Made the prototype partially dynamic. [Read feedback.](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 **Front end**
+* [Research: looping & higher order functions](https://github.com/KarinMeijvogel/bloktech/wiki/Looping-&-Higher-Order-functions)
+* Finished frontend's HTML/CSS. Started working on JS enhancements.
 
 **Back end**
+* Content is now dynamic, user profiles, user's liked list etc. are data on the server, that's being loaded into the HTML.
+* (Dis)like buttons are now form-buttons, that register the user's choices to the server. The (dis)liked person gets removed from the 'browse' page and liked people get added to the user's liked list.
 
 ## Week 4
 **Project Tech**
