@@ -1,7 +1,7 @@
 ## Looping
 Loops are a way to do something repeatedly. By iterating through a loop, you can run a piece of code as many times as you want. There are different types of iteration, as described below.
 
-**for statement**
+### **for statement**
 ```
 for ([initialExpression]; [condition]; [incrementExpression])
   statement
@@ -10,7 +10,7 @@ for ([initialExpression]; [condition]; [incrementExpression])
 A for loop repeats until a specified condition becomes false. 
 
 
-**do... while statement**
+### **do... while statement**
 ```
 do
   statement
@@ -19,7 +19,7 @@ while (condition);
 
 A do... while loop repeats until a specified condition becomes false. The statement is being executed and afterwards, the condition is being checked. If it's true, the statement is executed again.
 
-**while statement**
+### **while statement**
 ```
 while (condition)
   statement
@@ -28,7 +28,7 @@ while (condition)
 A while statement executes its statements as long as a specified condition is true. It checks the condition and if it's true, it executes the statement - then it checks again.
 
 
-**label statement**
+### **label statement**
 ```
 label :
    statement
@@ -37,7 +37,7 @@ label :
 You can write a label to identify a loop, and call it later to execute it. You can later use `break` or `continue` to tell the program to stop or continue the labeled loop.
 
 
-**break statement**
+### **break statement**
 ```
 break;
 break [label];
@@ -46,7 +46,7 @@ break [label];
 A break statement can be used to terminate a loop. In the example, the first one will terminate the loop that it's inside of. The second one will terminate the label specified after it.
 
 
-**continue statement**
+### **continue statement**
 ```
 continue;
 continue [label];
