@@ -67,3 +67,56 @@ A for... in/of statement creates a loop iterating over iterable objects. This in
 Source: [Loops and iteration (Mozilla)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
 
 ## Higher Order functions
+Functions are values, which means they can be passed as values or assigned to variables. Higher order functions take other functions as their arguments, or return them as their results. This has several useful advantages:
+
+* Abstraction: your code is easier to read and understand by other developers.
+* Composition: you can create different small functions that take care of one piece of logic, and then compose more complex functions by using the smaller ones.
+* It reduces bugs, and makes troubleshooting easier.
+
+```
+var grades = [
+    {name: 'John', grade: 8, sex: 'M'},
+    {name: 'Sarah', grade: 12, sex: 'F'},
+    {name: 'Bob', grade: 16, sex: 'M'},
+    {name: 'Johnny', grade: 2, sex: 'M'},
+    {name: 'Ethan', grade: 4, sex: 'M'},
+    {name: 'Paula', grade: 18, sex: 'F'},
+    {name: 'Donald', grade: 5, sex: 'M'},
+    {name: 'Jennifer', grade: 13, sex: 'F'},
+    {name: 'Courtney', grade: 15, sex: 'F'},
+    {name: 'Jane', grade: 9, sex: 'F'}
+]
+```
+```
+let isBoy = student => student.sex === 'M'
+
+let isGirl = student => student.sex === 'F'
+
+let getBoys = grades => (
+    grades.filter(isBoy)
+)
+
+let getGirls = grades => (
+    grades.filter(isGirl)
+)
+
+let average = grades => (
+    grades.reduce((acc, curr) => (
+        acc + curr.grade
+    ), 0) / grades.length
+)
+
+let maxGrade = grades => (
+    Math.max(...grades.map(student => student.grade))
+)
+
+let minGrade = grades => (
+    Math.min(...grades.map(student => student.grade))
+)
+```
+Example from dev.to, linked in sources down below.
+
+Sources:
+* [Eloquent JS, chapter 5](https://eloquentjavascript.net/05_higher_order.html)
+* [dev.to: Higher-order functions in Javascript](https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b)
+* [The Coding Train: Higher Order Functions in JavaScript](https://www.youtube.com/watch?v=H4awPsyugS0)
