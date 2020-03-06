@@ -87,6 +87,7 @@ var grades = [
     {name: 'Jane', grade: 9, sex: 'F'}
 ]
 ```
+Now we can write a script that makes it easier to calculate all kinds of things:
 ```
 let isBoy = student => student.sex === 'M'
 
