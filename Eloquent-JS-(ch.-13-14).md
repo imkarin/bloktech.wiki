@@ -25,6 +25,7 @@ Modern day browsers (Mozilla, Chrome) have a more serious attitutde towards stan
 
 # The Document Object Model (EJS ch. 14)
 See the HTML document as a nested set of boxes.
+
 ![HTML file example](https://eloquentjavascript.net/img/html-boxes.svg)
 
 The browser uses a data structure to represent this document, called the DOM. For each box, there is an object that we can interact with.
