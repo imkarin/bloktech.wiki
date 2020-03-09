@@ -12,7 +12,7 @@ Welcome to the bloktech wiki!
 * [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 * [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Estimated-Workload-(FE))
 * [Excercise: Elements by tag name](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week1)
-* Summary Eloquent JS (ch. 13 & 14)
+* [Summary Eloquent JS (ch. 13 & 14)](https://github.com/KarinMeijvogel/bloktech/wiki/Eloquent-JS-(ch.-13-14))
 
 **Back end**
 * Setup the boilerplate for the dating app
