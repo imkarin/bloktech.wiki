@@ -26,7 +26,7 @@ Welcome to the bloktech wiki!
 **Front end**
 * [Wrote a code plan (progressive enhancement)](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement))
 * [Excercise: Mouse trail](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week2/homework)
-* Summary Eloquent JS (ch. 15 & 18)
+* [Summary Eloquent JS (ch. 15 & 18)](https://github.com/KarinMeijvogel/bloktech/wiki/Eloquent-JS-(ch.-15---18))
 
 **Back end**
 * Setup Express server for the dating app
