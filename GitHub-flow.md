@@ -20,4 +20,4 @@ When all changes have been verified, you can merge your code into the master bra
 By creating a fork, you produce a personal copy of someone else's project. This is useful if you wanna contribute to someone's project, or if you want to use their project as the base of your own.
 
 Source:
-* [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
+* [Understanding the GitHub flow](https://guides.github.com/introduction/flow/) (13/3/2020)
