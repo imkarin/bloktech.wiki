@@ -1,5 +1,7 @@
 # Progressive enhancement
-Progressive Enhancement is the principle of starting with a solid base foundation and then adding enhancements to it, for clients that can handle the improved experience. It is developing your website or app from simplicity to complexity. It is considered good practice, because it covers a great range of potential issues. The big advantage is that it forces you to plan your project out, and think about how to get the most out of basic web technologies, before adding more complex scripts and functionalities. This way you'll always have a solid foundation to fall back on, once complexity is added to the project.
+Progressive Enhancement is the principle of starting with a solid base foundation and then adding enhancements to it, for clients that can handle the improved experience. It is developing your website or app from simplicity to complexity.
+
+It is considered good practice to use PE, because it covers a great range of potential issues. The big advantage is that it forces you to plan your project out, and think about how to get the most out of basic web technologies, before adding more complex scripts and functionalities. This way you'll always have a solid foundation to fall back on, once complexity is added to the project.
 
 ## Why would I use it?
 PE has many advantages, some of the most important ones are:
