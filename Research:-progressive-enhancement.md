@@ -1,0 +1,21 @@
+# Progressive enhancement
+Progressive Enhancement is the principle of starting with a solid base foundation and then adding enhancements to it, for clients that can handle the improved experience. It is developing your website or app from simplicity to complexity. It is considered good practice, because it covers a great range of potential issues. The big advantage is that it forces you to plan your project out, and think about how to get the most out of basic web technologies, before adding more complex scripts and functionalities. This way you'll always have a solid foundation to fall back on, once complexity is added to the project.
+
+## Why would I use it?
+PE has many advantages, some of the most important ones are:
+* It supports the principle of "Release early, release often." With a strong foundation, you will be able to release projects as soon as they work. Then you can start focusing on adding more complex enhancements.
+* PE projects are easily maintanable: troubleshooting is easier, and you can always fall back on your base foundation. You also don't have to worry about 'breaking' the basic functionalities of the project, while working on complexer interactions.
+* It gives your users the security of knowing your site/app's core functionalities will still work, even if their browser can't handle the enhancements.
+
+## How do I use it?
+PE can be broken down into several layers:
+1. HTML: clean and semantic HTML allows your site to work well with text-based and speech-based user-agents navigating the content.
+2. CSS: visual-based user-agents add your styling to the content on your site.
+3. JavaScript: this is where you add enhanced functionaliites, that add to the user experience. If the user-agent isn't able to use JavaScript, the base functionalities of your site will still work.
+
+## How will I use it in my feature?
+To see how I'll implement progressive enhancement in my dating app feature, see my [code plan](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement)).
+
+**Sources (visited 25/2/2020)**
+* https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+* https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
