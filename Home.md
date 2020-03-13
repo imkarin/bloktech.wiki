@@ -51,3 +51,21 @@ Welcome to the bloktech wiki!
 ## Week 4
 **Project Tech**
 * [Requirements list](https://github.com/KarinMeijvogel/bloktech/wiki/Requirements-list)
+
+**Project Tech**
+* Continued working on progressive enhancements of app.
+
+**Back end**
+* [Connected the server to the MongoDB database]()
+
+## Week 5
+**Project Tech**
+* Flow excercise
+* Conflicts exercise
+* Community exercise
+
+**Front end**
+* Continued working on progressive enhancements of app.
+
+**Back end**
+* Test: back-end individual feature.
