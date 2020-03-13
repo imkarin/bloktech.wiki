@@ -63,8 +63,8 @@ Welcome to the bloktech wiki!
 ## Week 5
 **Project Tech**
 * [Understanding the GitHub flow](https://github.com/KarinMeijvogel/bloktech/wiki/GitHub-flow)
-* [Merge conflicts exercise](https://github.com/KarinMeijvogel/merge-conflicts/issues/5)
-* Community exercise
+* [Managing Merge Conflicts course](https://github.com/KarinMeijvogel/merge-conflicts/issues/5)
+* [Community Starter Kit course]()
 
 **Front end**
 * Continued working on progressive enhancements of app.
