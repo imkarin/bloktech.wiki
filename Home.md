@@ -52,7 +52,7 @@ Welcome to the bloktech wiki!
 **Project Tech**
 * [Requirements list](https://github.com/KarinMeijvogel/bloktech/wiki/Requirements-list)
 
-**Project Tech**
+**Front end**
 * Continued working on progressive enhancements of app.
 
 **Back end**
