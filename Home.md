@@ -2,6 +2,8 @@ Welcome to the bloktech wiki!
 
 ## Week 1
 **Project Tech**
+* [Introduction to GitHub](https://github.com/KarinMeijvogel/github-slideshow)
+* [Patchwork (fork excercise)](https://github.com/KarinMeijvogel/patchwork)
 * [Benchmark: competitive analysis](https://github.com/KarinMeijvogel/bloktech/wiki/Benchmark:-competitive-analysis)
 * [Moodboard voor concept](https://github.com/KarinMeijvogel/bloktech/wiki/Moodboard-concept)
 * [Style guide](https://github.com/KarinMeijvogel/bloktech/wiki/Style-guide)
