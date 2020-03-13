@@ -64,7 +64,7 @@ Welcome to the bloktech wiki!
 **Project Tech**
 * [Understanding the GitHub flow](https://github.com/KarinMeijvogel/bloktech/wiki/GitHub-flow)
 * [Managing Merge Conflicts course](https://github.com/KarinMeijvogel/merge-conflicts/issues/5)
-* [Community Starter Kit course]()
+* [Community Starter Kit course](https://github.com/KarinMeijvogel/community-starter-kit/issues/8#ref-pullrequest-580825386)
 
 **Front end**
 * Continued working on progressive enhancements of app.
