@@ -63,7 +63,7 @@ Welcome to the bloktech wiki!
 ## Week 5
 **Project Tech**
 * [Understanding the GitHub flow](https://github.com/KarinMeijvogel/bloktech/wiki/GitHub-flow)
-* Conflicts exercise
+* [Merge conflicts exercise](https://github.com/KarinMeijvogel/merge-conflicts/issues/5)
 * Community exercise
 
 **Front end**
