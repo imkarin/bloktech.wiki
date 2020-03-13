@@ -8,7 +8,7 @@ Welcome to the bloktech wiki!
 * [Job stories](https://github.com/KarinMeijvogel/bloktech/wiki/Job-stories)
 
 **Front end**
-* Research: progressive enhancement
+* [Research: progressive enhancement](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-progressive-enhancement)
 * [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 * [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Estimated-Workload-(FE))
 * [Excercise: Elements by tag name](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week1)
