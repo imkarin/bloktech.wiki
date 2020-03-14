@@ -22,7 +22,7 @@ Welcome to the bloktech wiki!
 
 ## Week 2
 **Project Tech**
-* Chosen job story & wireflow
+* [Chosen job story & wireflow](https://github.com/KarinMeijvogel/bloktech/wiki/Wireflow)
 * [Static prototype & feedback](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 **Front end**
