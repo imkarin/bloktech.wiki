@@ -8,4 +8,4 @@ The job story revolves around three pages:
 * The 'liked people' page, where the user sees all the people he has liked.
 
 
-<img src="https://i.imgur.com/GWFHYe6.jpg" width="700px">
+<img src="https://i.imgur.com/jwnFwag.png" width="700px">
