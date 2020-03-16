@@ -1,5 +1,11 @@
 ## Prototypes in JavaScript
+Everything in JavaScript, arrays, functions etc. is an object. All objects have a prototype, `Object.prototype`. This prototype contains all kind of functions (methods) that you can run on your object, for example `hasOwnProperty`. Prototypes are like the blueprints for objects.
 
+If you call a method or property on an object but it's not on the object itself, it will look for this method or property through the prototypical chain (__proto__ in console).
+
+An example of where this could be useful, is if you want to create multiple objects with similar properties, but want to add a specific property or method to only 1 of them.
+
+Never modify the prototypes of standard JavaScript objects, only your own prototypes.
 
 Sources:
 * [The Coding Train: 9.19 Prototyping and JavaScript](https://www.youtube.com/watch?v=hS_WqkyUah8)
