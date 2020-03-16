@@ -21,7 +21,7 @@ paragraph.textContent = x;
 let x;
 ```
 
-Source: [W3Schools: JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp)
+Source: [W3Schools: JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp) (16/3/2020)
 
 ## Closures
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
