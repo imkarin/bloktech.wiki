@@ -1,6 +1,10 @@
 ## Prototypes in JavaScript
 
 
+Sources:
+* [The Coding Train: 9.19 Prototyping and JavaScript](https://www.youtube.com/watch?v=hS_WqkyUah8)
+* [The Coding Train: 9.20 Look away! Inheritance with Prototype in JavaScript](https://www.youtube.com/watch?v=CpmE5twq1h0)
+
 ## Hoisting
 JavaScript's default behaviour is that it moves declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable, JavaScript moves it up. This means that you can assign values to variables even before you declare them, as long as you declare them somewhere in the file:
 
@@ -24,7 +28,7 @@ Every closure has three scopes:
 Example from Mozilla web docs:
 ```
 // global scope
-var e = 10;
+let e = 10;
 function sum(a){
   return function(b){
     return function(c){
