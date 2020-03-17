@@ -71,4 +71,4 @@ Welcome to the bloktech wiki!
 * Continued working on progressive enhancements of app.
 
 **Back end**
-* [Server now reads, updates, creates and delete data in database. Users can login, and through sessions they will see their own data (matches/pending likes, browse-page with people they haven't seen yet).](https://github.com/KarinMeijvogel/bloktech/tree/d53fa39ddcdf0ded75fc82aca16ecd5290cd7baa)
+* Server now reads, updates, creates and delete data in database. Users can login, and through sessions they will see their own data (matches/pending likes, browse-page with people they haven't seen yet). [See the code of week 5 here.](https://github.com/KarinMeijvogel/bloktech/tree/d53fa39ddcdf0ded75fc82aca16ecd5290cd7baa)
