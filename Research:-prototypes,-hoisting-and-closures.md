@@ -22,6 +22,7 @@ let x;
 ```
 
 **Execution context**
+
 Global Execution context: by default, without writing any js, we have the GEC available; aka. window (global object).
 We can refer to this global object by calling:
 `window` (equals to global object)
@@ -30,7 +31,9 @@ We can refer to this global object by calling:
 
 When the js interpreter reads our code we enter in the creation phase, the creation phase defines the window (global object) and it defines the 'this' object (window). All variables are 'undefined'. Memory spaces are being made for all variables and functions in the js file.
 
-Function Execution context: what happens inside the function. Is created whenever a function is called (invoked). This way you can switch between the global and the function execution context.
+Function Execution context: what happens inside the function. Is created whenever a function is called (invoked). This way you can switch between the global and the function execution context. Instead of a global object, an arguments object gets created (array-like).
+
+The scope is the current context of execution.
 
 Source:
 * [W3Schools: JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp) (16/3/2020)
