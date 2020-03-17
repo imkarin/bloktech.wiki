@@ -21,7 +21,20 @@ paragraph.textContent = x;
 let x;
 ```
 
-Source: [W3Schools: JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp) (16/3/2020)
+**Execution context**
+Global Execution context: by default, without writing any js, we have the GEC available; aka. window (global object).
+We can refer to this global object by calling:
+`window` (equals to global object)
+`this` (equals window)
+`global` (equals global object in nodeJS)
+
+When the js interpreter reads our code we enter in the creation phase, the creation phase defines the window (global object) and it defines the 'this' object (window). All variables are 'undefined'. Memory spaces are being made for all variables and functions in the js file.
+
+Function Execution context: what happens inside the function. Is created whenever a function is called (invoked). This way you can switch between the global and the function execution context.
+
+Source:
+* [W3Schools: JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp) (16/3/2020)
+* Front-end class week 6
 
 ## Closures
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
