@@ -1,12 +1,4 @@
-**Project Tech**
-1. [Benchmark](https://github.com/KarinMeijvogel/bloktech/wiki/Benchmark:-competitive-analysis)
-2. [Moodboard concept](https://github.com/KarinMeijvogel/bloktech/wiki/Moodboard-concept)
-3. [Style guide](https://github.com/KarinMeijvogel/bloktech/wiki/Style-guide)
-4. [Job stories](https://github.com/KarinMeijvogel/bloktech/wiki/Job-stories)
-5. Job story wireflow
-6. [Static prototype & feedback](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
-7. [Research: code standards & editors](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-code-standards,-style-and-editors)
-8. [Research: linters & extensions](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-linters-&-extensions)
+[Project Tech progress](https://github.com/KarinMeijvogel/bloktech/wiki/Project-Tech-progress)
  
 
 ***
@@ -17,8 +9,6 @@
 
 
 ***
-**Back end**
-
-[Backend process](https://github.com/KarinMeijvogel/bloktech/wiki/Backend-progress)
+[Backend progress](https://github.com/KarinMeijvogel/bloktech/wiki/Backend-progress)
 
 
