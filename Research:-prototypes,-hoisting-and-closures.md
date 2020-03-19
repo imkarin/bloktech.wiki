@@ -7,10 +7,6 @@ An example of where this could be useful, is if you want to create multiple obje
 
 Never modify the prototypes of standard JavaScript objects, only your own prototypes.
 
-Sources:
-* [The Coding Train: 9.19 Prototyping and JavaScript](https://www.youtube.com/watch?v=hS_WqkyUah8)
-* [The Coding Train: 9.20 Look away! Inheritance with Prototype in JavaScript](https://www.youtube.com/watch?v=CpmE5twq1h0)
-
 ## Hoisting
 JavaScript's default behaviour is that it moves declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable, JavaScript moves it up. This means that you can assign values to variables even before you declare them, as long as you declare them somewhere in the file:
 
@@ -34,10 +30,6 @@ When the js interpreter reads our code we enter in the creation phase, the creat
 Function Execution context: what happens inside the function. Is created whenever a function is called (invoked). This way you can switch between the global and the function execution context. Instead of a global object, an arguments object gets created (array-like).
 
 The scope is the current context of execution.
-
-Source:
-* [W3Schools: JavaScript Hoisting](https://www.w3schools.com/js/js_hoisting.asp) (16/3/2020)
-* Front-end class week 6
 
 ## Closures
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
@@ -64,4 +56,8 @@ function sum(a){
 }
 ```
 
-Source: [Mozilla web docs: closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures) (16/3/2020)
+Sources: 
+* Closures. (2020, March 6). Retrieved from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+* JavaScript Hoisting. (n.d.). Retrieved March 19, 2020, from https://www.w3schools.com/js/js_hoisting.asp
+* The Coding Train. (2017, February 22). 9.19: Prototypes in Javascript - p5.js Tutorial [Video file]. Retrieved from https://www.youtube.com/watch?v=hS_WqkyUah8
+* The Coding Train. (2019, February 28). 9.20: Look away! Inheritance with Prototype in JavaScript - p5.js Tutorial [Video file]. Retrieved from https://www.youtube.com/watch?v=CpmE5twq1h0
