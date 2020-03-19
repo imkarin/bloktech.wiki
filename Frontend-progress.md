@@ -2,13 +2,13 @@
 * [Research: progressive enhancement](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-progressive-enhancement)
 * [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 * [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Estimated-Workload-(FE))
-* [Excercise: Elements by tag name](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week1)
+* [Excercise: Elements by tag name](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/week1/FE1homework)
 * [Summary Eloquent JS (ch. 13 & 14)](https://github.com/KarinMeijvogel/bloktech/wiki/Eloquent-JS-(ch.-13-14))
 
 
 ## Week 2
 * [Wrote a code plan (progressive enhancement)](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement))
-* [Excercise: Mouse trail](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/frontend/week2/homework)
+* [Excercise: Mouse trail](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/week2/FE2homework)
 * [Summary Eloquent JS (ch. 15 & 18)](https://github.com/KarinMeijvogel/bloktech/wiki/Eloquent-JS-(ch.-15---18))
 
 
