@@ -7,6 +7,10 @@ An example of where this could be useful, is if you want to create multiple obje
 
 Never modify the prototypes of standard JavaScript objects, only your own prototypes.
 
+**How will I use this?**
+
+I could use prototypes by working with classes in the 'liked people' list. For example, I could make a class 'newMatchDot' and add a little red dot to every new match in the user's liked list, that he hasn't opened yet.
+
 ## Hoisting
 JavaScript's default behaviour is that it moves declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable, JavaScript moves it up. This means that you can assign values to variables even before you declare them, as long as you declare them somewhere in the file:
 
@@ -31,8 +35,9 @@ Function Execution context: what happens inside the function. Is created wheneve
 
 The scope is the current context of execution.
 
-** How will I use this? **
-Hoisting will be useful for my app, since I have several variables that I will be using in multiple functions. Therefore, I will declare themin the global scope, without assigning them. This way I can update their values in multiple functions. For example: an array 'chats' filled with a chat for every person in the user's liked list. I might want to access these chats in a 'delete' function, where the user chooses to remove a person/chat. However, I might also want to have a function 'chatOptions', that opens a menu when the user clicks on a chat.
+**How will I use this?**
+
+Hoisting will be useful for my app, since I have several variables that I will be using in multiple functions. Therefore, I will declare them in the global scope, without assigning them. This way I can update their values in multiple functions. For example: an array 'chats' filled with a chat for every person in the user's liked list. I might want to access these chats in a 'delete' function, where the user chooses to remove a person/chat. However, I might also want to have a function 'chatOptions', that opens a menu when the user clicks on a chat.
 
 ## Closures
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
@@ -59,8 +64,9 @@ function sum(a){
 }
 ```
 
-** How will I use this? **
-I could apply closures when making the 'chat options' menu (delete, mark as read, etc.). I can imagine adding an eventlistener to the profile pictures in the chat list, that run the chatOptions() function on click. This function will determine the profile picture clicked through the 'this' keyword, and this way I can determine which person the user clicked on. I'll declare the variable "clickedPerson" and assign this person's name to it. This function will also contain contain eventlisteners for every chat option: if the user presses delete, the chat will be deleted. I can use the person's name from the outer scope to create a pop-up asking "Are you sure you want to delete <name>?"
+**How will I use this?**
+
+I could apply closures when making the 'chat options' menu (delete, mark as read, etc.). I can imagine adding an eventlistener to the profile pictures in the chat list, that run the chatOptions() function on click. This function will determine the profile picture clicked through the 'this' keyword, and this way I can determine which person the user clicked on. I'll declare the variable "clickedPerson" and assign this person's name to it. This function will also contain eventlisteners for every chat option: if the user presses delete, the chat will be deleted. I can use the person's name from the outer scope to create a pop-up asking "Are you sure you want to delete <name>?"
 
 ## Sources
 Closures. (2020, March 6). Retrieved from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
