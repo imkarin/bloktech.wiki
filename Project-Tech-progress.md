@@ -13,7 +13,7 @@
 ## Week 3
 * [Research: code standards, style and editors](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-code-standards,-style-and-editors)
 * [Research: linters and extensions](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-linters-&-extensions)
-* Made the prototype partially dynamic. [Read feedback.](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
+* Made the prototype partially dynamic with Express & EJS. [Read feedback.](https://github.com/KarinMeijvogel/bloktech/wiki/Static-prototype-&-feedback)
 
 ## Week 4
 * [Requirements list](https://github.com/KarinMeijvogel/bloktech/wiki/Requirements-list)
