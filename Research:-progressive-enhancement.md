@@ -18,6 +18,7 @@ PE can be broken down into several layers:
 ## How will I use it in my feature?
 To see how I'll implement progressive enhancement in my dating app feature, see my [code plan](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement)).
 
-**Sources (visited 25/2/2020)**
-* https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
-* https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+## Sources
+Ontwikkelen met progressive enhancement · Fronteers. (n.d.). Retrieved February 25, 2020, from https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+
+Progressive Enhancement: What It Is, And How To Use It? (2009, April 22). Retrieved from https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
