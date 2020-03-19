@@ -63,9 +63,6 @@ for (variable in object)
 
 A for... in/of statement creates a loop iterating over iterable objects. This includes arrays, strings and array-like objects like Nodelist. for... if returns a list of keys on the object being iterated, while for... of returns the values of the numeric properties of the object being iterated.
 
-
-Source: [Loops and iteration (Mozilla)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
-
 # Higher Order functions
 Functions are values, which means they can be passed as values or assigned to variables. Higher order functions take other functions as their arguments, or return them as their results. This has several useful advantages:
 
@@ -117,7 +114,11 @@ let minGrade = grades => (
 ```
 _Example from dev.to, linked in sources down below._
 
-Sources:
-* [Eloquent JS, chapter 5](https://eloquentjavascript.net/05_higher_order.html)
-* [dev.to: Higher-order functions in Javascript](https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b)
-* [The Coding Train: Higher Order Functions in JavaScript](https://www.youtube.com/watch?v=H4awPsyugS0)
+## Sources
+Cosset, D. (2019, February 16). Higher-order functions in Javascript. Retrieved from https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
+
+Higher-Order Functions :: Eloquent JavaScript. (n.d.). Retrieved March 5, 2020, from https://eloquentjavascript.net/05_higher_order.html
+
+Loops and iteration. (2020, January 30). Retrieved from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+
+The Coding Train. (2018, February 19). 16.5: Higher Order Functions in JavaScript - Topics of JavaScript/ES6 [Video file]. Retrieved from https://www.youtube.com/watch?v=H4awPsyugS0
