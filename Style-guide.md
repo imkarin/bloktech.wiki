@@ -20,4 +20,6 @@
 
 
 ## Visuals and photography
+> Round images for profile pictures and band-pictures in people's music lists.
+
 ![girl pfp](https://i.imgur.com/8lMchvf.png) ![guy pfp](https://i.imgur.com/nPHSrHG.png)
