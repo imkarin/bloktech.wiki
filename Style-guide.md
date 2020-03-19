@@ -4,7 +4,7 @@
 ![logo](https://i.imgur.com/PpGtXiB.png)
 
 ## Color palette
-> Blue and purple color palette
+> Color pallette based on coral pink and dark pastel purple.
 
 ![color palette](https://i.imgur.com/YDGk8T6.png)
 
