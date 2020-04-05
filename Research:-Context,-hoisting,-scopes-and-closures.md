@@ -15,17 +15,16 @@ When the JavaScript interpreter reads our code, we enter the **creation phase**.
 After the Creation Phase sets up the execution context, the engine synchronously executed the code within the function, from top to bottom. This phase returns values: it evaluates expressions, returning values, and it executes functions, returning values as well. These values will be assigned to the 'undefined' variables that were stored in the Creation Phase. 
 
 ## Execution contexts
-**Global Execution context:** by default, without writing any js, we have the Global Execution context available; aka. the window, or global object. We can refer to this global object by calling:
+### Global Execution context
+By default, without writing any js, we have the Global Execution context available; aka. the window, or global object. We can refer to this global object by calling:
 * `window` (equals to global object)
 * `this` (equals window)
 * `global` (equals global object in nodeJS)
 
-**Function Execution context:** what happens inside the function. The Function Execution context is created whenever a function is called (invoked). This way you can switch between the global and the function execution context. Instead of a global object, an `arguments` object gets created (array-like).
+### Function Execution context
+What happens inside the function. The Function Execution context is created whenever a function is called (invoked). This way you can switch between the global and the function execution context. Instead of a global object, an `arguments` object gets created (array-like).
 
-The scope is the current context of execution.
-
-## Scope in JavaScript
-...
+The scope is the current context of execution, more about this in the section ["Closures and scopes"]().
 
 ## Hoisting
 JavaScript's default behaviour is that it moves variable declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable, JavaScript moves it up. This means that you can assign values to variables even before you declare them, as long as you declare them somewhere in the file:
@@ -41,7 +40,7 @@ let x;
 
 Hoisting will be useful for my app, since I have several variables that I will be using in multiple functions. Therefore, I will declare them in the global scope, without assigning them. This way I can update their values in multiple functions. For example: an array 'chats' filled with a chat for every person in the user's liked list. I might want to access these chats in a 'delete' function, where the user chooses to remove a person/chat. However, I might also want to have a function 'chatOptions', that opens a menu when the user clicks on a chat.
 
-## Closures
+## Closures and scopes
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
 
 Every closure has three scopes:
