@@ -13,14 +13,15 @@
 
 
 ## Week 3
-* [Research: looping & higher order functions](https://github.com/KarinMeijvogel/bloktech/wiki/Looping-&-Higher-Order-functions)
 * Finished frontend's HTML/CSS. Started working on JS enhancements.
+* [Research: looping & higher order functions](https://github.com/KarinMeijvogel/bloktech/wiki/Looping-&-Higher-Order-functions)
 
 
 ## Week 4
 * Continued working on progressive enhancements of app.
 * [Research: Prototypes](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Prototypes)
 * [Research: Scope, hoisting, context and closures](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Scope,-hoisting,-context-and-closures)
+
 
 ## Week 5
 * Continued working on progressive enhancements of app.
