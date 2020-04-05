@@ -20,7 +20,7 @@
 ## Week 4
 * Continued working on progressive enhancements of app.
 * [Research: Prototypes](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Prototypes)
-* [Research: Scope, hoisting and closures](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Scope,-hoisting-and-closures)
+* [Research: Scope, hoisting, context and closures](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Scope,-hoisting,-context-and-closures)
 
 ## Week 5
 * Continued working on progressive enhancements of app.
