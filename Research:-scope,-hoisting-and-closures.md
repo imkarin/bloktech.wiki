@@ -1,15 +1,5 @@
-## Prototypes in JavaScript
-Everything in JavaScript, arrays, functions etc. is an object. All objects have a prototype, `Object.prototype`. This prototype contains all kind of functions (methods) that you can run on your object, for example `hasOwnProperty`. Prototypes are like the blueprints for objects.
+## Scope in JavaScript
 
-If you call a method or property on an object but it's not on the object itself, it will look for this method or property through the prototypical chain (__proto__ in console).
-
-An example of where this could be useful, is if you want to create multiple objects with similar properties, but want to add a specific property or method to only 1 of them.
-
-Never modify the prototypes of standard JavaScript objects, only your own prototypes.
-
-**How will I use this?**
-
-I could use prototypes by working with classes in the 'liked people' list. For example, I could make a class 'newMatchDot' and add a little red dot to every new match in the user's liked list, that he hasn't opened yet.
 
 ## Hoisting
 JavaScript's default behaviour is that it moves declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable, JavaScript moves it up. This means that you can assign values to variables even before you declare them, as long as you declare them somewhere in the file:
@@ -72,7 +62,3 @@ I could apply closures when making the 'chat options' menu (delete, mark as read
 Closures. (2020, March 6). Retrieved from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
 JavaScript Hoisting. (n.d.). Retrieved March 19, 2020, from https://www.w3schools.com/js/js_hoisting.asp
-
-The Coding Train. (2017, February 22). 9.19: Prototypes in Javascript - p5.js Tutorial [Video file]. Retrieved from https://www.youtube.com/watch?v=hS_WqkyUah8
-
-The Coding Train. (2019, February 28). 9.20: Look away! Inheritance with Prototype in JavaScript - p5.js Tutorial [Video file]. Retrieved from https://www.youtube.com/watch?v=CpmE5twq1h0
