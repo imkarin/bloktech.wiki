@@ -12,4 +12,6 @@ Never modify the prototypes of standard JavaScript objects, only your own protot
 I could use prototypes by working with classes in the 'liked people' list. For example, I could make a class 'newMatchDot' and add a little red dot to every new match in the user's liked list, that he hasn't opened yet.
 
 ### Sources
+The Coding Train. (2017, February 22). 9.19: Prototypes in Javascript - p5.js Tutorial [Video file]. Retrieved from https://www.youtube.com/watch?v=hS_WqkyUah8
+
 The Coding Train. (2019, February 28). 9.20: Look away! Inheritance with Prototype in JavaScript - p5.js Tutorial [Video file]. Retrieved from https://www.youtube.com/watch?v=CpmE5twq1h0
