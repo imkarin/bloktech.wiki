@@ -7,7 +7,7 @@ An example of where this could be useful, is if you want to create multiple obje
 
 **Never** modify the prototypes of standard JavaScript objects, only your own prototypes.
 
-**How will I use this?**
+### How will I use this?
 
 I could use prototypes by working with classes in the 'liked people' list. For example, I could make a class 'newMatchDot' and add a little red dot to every new match in the user's liked list, that he hasn't opened yet.
 
