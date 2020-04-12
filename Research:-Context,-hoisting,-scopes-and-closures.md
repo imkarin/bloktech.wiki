@@ -27,20 +27,49 @@ What happens inside the function. The Function Execution context is created when
 The scope is the current context of execution, more about this in the section ["Closures and scopes"](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures#closures-and-scopes).
 
 ## Hoisting
-JavaScript's default behaviour is that it moves variable declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable, JavaScript moves it up. This means that you can assign values to variables even before you declare them, as long as you declare them somewhere in the file:
+JavaScript's default behaviour is that it moves variable and function declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable or function, JavaScript moves it up. This means that you can assign values to variables and call functions even before you declare them, as long as you declare them somewhere in the file.
+
+This code will work:
 
 ```
 x = "hello"; 
-paragraph = document.getElementById("demo");
-paragraph.textContent = x;
+console.log(x); // Will print "hello"
 let x;
 ```
+This code won't work:
+```
+console.log(x); // Uncaught ReferenceError: Cannot access 'aba' before initialization
+let x = "hello"
+```
 
-**How will I use this?**
+**Implementation in my code**
 
-Hoisting will be useful for my app, since I have several variables that I will be using in multiple functions. Therefore, I will declare them in the global scope, without assigning them. This way I can update their values in multiple functions. For example: an array 'chats' filled with a chat for every person in the user's liked list. I might want to access these chats in a 'delete' function, where the user chooses to remove a person/chat. However, I might also want to have a function 'chatOptions', that opens a menu when the user clicks on a chat.
+To make my code easier to read, I can declare functions at the bottom of the code. I can call these functions earlier in the code, as shown in the images below. The displayContent() function creates list items for every person the user hasn't liked yet (rendered from local storage). The function is called in the beginning of the code, even though it is declared later. This is possible thanks to hoisting.
 
-## Closures and scopes
+![Hoisting2](https://user-images.githubusercontent.com/57796369/79082032-fcb06480-7d22-11ea-8713-abf3d9b0c97e.PNG)
+![Hoisting1](https://user-images.githubusercontent.com/57796369/79082030-f91cdd80-7d22-11ea-9f35-2fc24a311518.PNG)
+
+## Scope
+Scope in JavaScript refers to the current context of code. The scope determines which certain variables, functions or objects are accessible right now. If a variable is not in the current scope, it's not available for use. There are two kinds of scopes: global scope and local scope.
+
+### Global scope
+If a variable is defined outside all functions and curly braces `{}`, it is defined in the global scope. You can use this variable anywhere in the code, including functions and their inner functions.
+
+### Local scope
+Variables that are only available in certain areas of your code (locally), are defined in a local scope. There are two types: function scopes and block scopes.
+
+**Functions scopes**: when a variable is declared in a function, it is only accessible in this function (and its inner functions).
+
+**Block scopes**: when a variable is declared with `const` or `let` within curly braces `{}`, it is only accessible within these braces.
+
+
+**Implementation in my code**
+
+In the images below, you see how I make use of the global scope in my code. I define variables for the HTML elements in the global scope, so I can use them throughout my entire code (in several functions, that update these variables).
+
+
+
+## Closures
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
 
 Every closure has three scopes:
