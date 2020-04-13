@@ -24,7 +24,7 @@ By default, without writing any js, we have the Global Execution context availab
 ### Function Execution context
 What happens inside the function. The Function Execution context is created whenever a function is called (invoked). This way you can switch between the global and the function execution context. Instead of a global object, an `arguments` object gets created (array-like).
 
-The scope is the current context of execution, more about this in the section ["Closures and scopes"](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures#closures-and-scopes).
+The scope is the current context of execution, more about this in the section ["Scopes"](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures#scopes).
 
 ## Hoisting
 JavaScript's default behaviour is that it moves variable and function declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable or function, JavaScript moves it up. This means that you can assign values to variables and call functions even before you declare them, as long as you declare them somewhere in the file.
@@ -67,17 +67,43 @@ Variables that are only available in certain areas of your code (locally), are d
 
 In the images below, you see how I make use of the global scope in my code. I define variables for the HTML elements in the global scope, so I can use them throughout my entire code (in several functions, that update these variables).
 
+Global variables are being defined, for example the chatList (an `<ul>` in the HTML document) and the data from localStorage.
 
+![Scope1](https://user-images.githubusercontent.com/57796369/79083237-53bb3700-7d2d-11ea-8afc-c106c2d2c10f.PNG)
+
+In the function displayContent, the `<ul>` is being filled with new content.
+
+![Scope2](https://user-images.githubusercontent.com/57796369/79083239-5453cd80-7d2d-11ea-8a52-c7b0b3d82ef4.PNG)
+
+In the function dislike, the clickedUser is being defined by searching for their name in the data.
+
+![Scope3](https://user-images.githubusercontent.com/57796369/79083240-5453cd80-7d2d-11ea-8433-000dc20965d5.PNG)
 
 ## Closures
+Whenever you create a function within another function, you create a closure. 
+
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
+
+This is useful, because it allows you to access a function's private variables from the outside. Here's an example:
+```
+function outerFunction() {
+  const privateVariable = "Hello";
+
+  return innerFunction() {
+    console.log(privateVariable);
+  }
+}
+
+let showPrivateVariable = outerFunction();
+showPrivateVariable(); // console.logs "Hello"
+```
 
 Every closure has three scopes:
 * Local scope (its own scope)
 * Outer function's scope
 * Global scope
 
-Example from Mozilla web docs:
+An example of working closures:
 ```
 // global scope
 let e = 10;
@@ -94,9 +120,8 @@ function sum(a){
 }
 ```
 
-**How will I use this?**
+**Implementation in my code**
 
-I could apply closures when making the 'chat options' menu (delete, mark as read, etc.). I can imagine adding an eventlistener to the profile pictures in the chat list, that run the chatOptions() function on click. This function will determine the profile picture clicked through the 'this' keyword, and this way I can determine which person the user clicked on. I'll declare the variable "clickedPerson" and assign this person's name to it. This function will also contain eventlisteners for every chat option: if the user presses delete, the chat will be deleted. I can use the person's name from the outer scope to create a pop-up asking "Are you sure you want to delete <name>?"
 
 ## Sources
 * JS Demystified 01 - Variable Hoisting. (n.d.). Retrieved March 20, 2020, from https://codeburst.io/javascript-demystified-variable-hoisting-c3c4d2e8fd40
