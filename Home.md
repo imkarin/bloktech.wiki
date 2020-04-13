@@ -56,7 +56,7 @@ Welcome to the bloktech wiki!
 
 **Front end**
 * Continued working on progressive enhancements of app.
-* [Research: prototypes, hoisting and closures](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-prototypes,-hoisting-and-closures)
+* [Research: prototypes, hoisting and closures](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures)
 
 **Back end**
 * [Connected the server to the MongoDB database](https://github.com/KarinMeijvogel/bloktech/tree/b3411343625b6e81c9c6c801023ba4151a74faef)
