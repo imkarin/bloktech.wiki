@@ -18,7 +18,9 @@ PE can be broken down into several layers:
 3. JavaScript: this is where you add enhanced functionaliites, that add to the user experience. If the user-agent isn't able to use JavaScript, the base functionalities of your site will still work.
 
 ## How will I use it in my feature?
-To see how I'll implement progressive enhancement in my dating app feature, see my [code plan](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement)).
+I've made a [code plan](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement)) to describe what kind of progressive enhancements I will implement in my dating app feature.
+
+<img src="" width="33%" />
 
 ## Sources
 Ontwikkelen met progressive enhancement · Fronteers. (n.d.). Retrieved February 25, 2020, from https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
