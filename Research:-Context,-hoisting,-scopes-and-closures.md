@@ -58,9 +58,8 @@ If a variable is defined outside all functions and curly braces `{}`, it is defi
 ### Local scope
 Variables that are only available in certain areas of your code (locally), are defined in a local scope. There are two types: function scopes and block scopes.
 
-**Functions scopes**: when a variable is declared in a function, it is only accessible in this function (and its inner functions).
-
-**Block scopes**: when a variable is declared with `const` or `let` within curly braces `{}`, it is only accessible within these braces.
+* Functions scopes: when a variable is declared in a function, it is only accessible in this function (and its inner functions).
+* Block scopes: when a variable is declared with `const` or `let` within curly braces `{}`, it is only accessible within these braces.
 
 
 **Implementation in my code**
@@ -84,20 +83,6 @@ Whenever you create a function within another function, you create a closure.
 
 A closure gives you access to an outer function's scope (lexical environment), when you're inside an inner function. They're useful because they let you associate data (the lexical environment) with inner functions that operate on that data.
 
-This is useful, because it allows you to access a function's private variables from the outside. Here's an example:
-```
-function outerFunction() {
-  const privateVariable = "Hello";
-
-  return innerFunction() {
-    console.log(privateVariable);
-  }
-}
-
-let showPrivateVariable = outerFunction();
-showPrivateVariable(); // console.logs "Hello"
-```
-
 Every closure has three scopes:
 * Local scope (its own scope)
 * Outer function's scope
@@ -119,6 +104,21 @@ function sum(a){
   }
 }
 ```
+
+Closures are particularly useful, because they allow you to access a function's private variables from the outside. Here's an example:
+```
+function outerFunction() {
+  const privateVariable = "Hello";
+
+  return innerFunction() {
+    console.log(privateVariable);
+  }
+}
+
+let showPrivateVariable = outerFunction();
+showPrivateVariable(); // console.logs "Hello"
+```
+
 
 **Implementation in my code**
 
