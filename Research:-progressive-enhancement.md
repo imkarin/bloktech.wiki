@@ -20,7 +20,7 @@ PE can be broken down into several layers:
 ## How will I use it in my feature?
 I've made a [code plan](https://github.com/KarinMeijvogel/bloktech/wiki/Code-plan-(progressive-enhancement)) to describe what kind of progressive enhancements I will implement in my dating app feature.
 
-Here's is how one of the pages looked, enhanced from HTML to CSS to JavaScript.
+Here's is how one of the pages looks, enhanced from HTML to CSS to JavaScript.
 
 <img src="https://user-images.githubusercontent.com/57796369/79144538-6da55a00-7dbf-11ea-8e33-4a591a91bdd8.gif" width="31%" alt="html only" /> <img src="https://user-images.githubusercontent.com/57796369/79144588-8150c080-7dbf-11ea-82c4-56f1c0d29741.gif" width="31%" alt="css enhancement" /> <img src="https://user-images.githubusercontent.com/57796369/79144563-77c75880-7dbf-11ea-871d-80fd61a61f80.gif" width="31%" alt="js enhancement" />
 
