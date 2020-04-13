@@ -46,8 +46,8 @@ let x = "hello"
 
 To make my code easier to read, I can declare functions at the bottom of the code. I can call these functions earlier in the code, as shown in the images below. The displayContent() function creates list items for every person the user hasn't liked yet (rendered from local storage). The function is called in the beginning of the code, even though it is declared later. This is possible thanks to hoisting.
 
-![Hoisting2](https://user-images.githubusercontent.com/57796369/79082032-fcb06480-7d22-11ea-8713-abf3d9b0c97e.PNG)
-![Hoisting1](https://user-images.githubusercontent.com/57796369/79082030-f91cdd80-7d22-11ea-9f35-2fc24a311518.PNG)
+![Hoisting-1](https://user-images.githubusercontent.com/57796369/79119196-0de38a80-7d90-11ea-9ffd-70560a6f6ccb.PNG)
+![Hoisting-2](https://user-images.githubusercontent.com/57796369/79119193-0d4af400-7d90-11ea-9ff4-c49993208b5d.PNG)
 
 ## Scope
 Scope in JavaScript refers to the current context of code. The scope determines which certain variables, functions or objects are accessible right now. If a variable is not in the current scope, it's not available for use. There are two kinds of scopes: global scope and local scope.
@@ -122,6 +122,12 @@ showPrivateVariable(); // console.logs "Hello"
 
 **Implementation in my code**
 
+I also used closures to improve the readability of my code, and to keep variables private but still accessible from the outside. On every profile page, the user sees a like and dislike button, to rate the person whose profile he's currently looking at. These buttons use the same variable to work: the `ratedPerson` variable, which is the person whose profile we're looking at.
+
+The ratedPerson's `liked` status has to be changed to `true` or `false`, depending on which button our user clicked. So we have two separate actions, using the same variable. A `like` function, that gets executed when the like button is clicked, and a `dislike` function that is bound to the dislike button.
+
+![Closure2](https://user-images.githubusercontent.com/57796369/79117769-4e410980-7d8c-11ea-96a0-e883ed5a3d5c.PNG)
+![Closure1](https://user-images.githubusercontent.com/57796369/79117771-4ed9a000-7d8c-11ea-97a9-d2f3302da87f.PNG)
 
 ## Sources
 * JS Demystified 01 - Variable Hoisting. (n.d.). Retrieved March 20, 2020, from https://codeburst.io/javascript-demystified-variable-hoisting-c3c4d2e8fd40
