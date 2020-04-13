@@ -24,7 +24,7 @@ By default, without writing any js, we have the Global Execution context availab
 ### Function Execution context
 What happens inside the function. The Function Execution context is created whenever a function is called (invoked). This way you can switch between the global and the function execution context. Instead of a global object, an `arguments` object gets created (array-like).
 
-The scope is the current context of execution, more about this in the section ["Scopes"](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures#scopes).
+The scope is the current context of execution, more about this in the section ["Scope"](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures#scope).
 
 ## Hoisting
 JavaScript's default behaviour is that it moves variable and function declarations to the top of the .js document. This principle is called hoisting. As soon as you declare a variable or function, JavaScript moves it up. This means that you can assign values to variables and call functions even before you declare them, as long as you declare them somewhere in the file.
