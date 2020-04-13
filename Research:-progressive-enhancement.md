@@ -1,4 +1,6 @@
 # Progressive enhancement
+![progressive-enhancement](https://user-images.githubusercontent.com/57796369/79123421-69b31100-7d9a-11ea-96e9-70df0bbb5d65.png)
+
 Progressive Enhancement is the principle of starting with a solid base foundation and then adding enhancements to it, for clients that can handle the improved experience. It is developing your website or app from simplicity to complexity.
 
 It is considered good practice to use PE, because it covers a great range of potential issues. The big advantage is that it forces you to plan your project out, and think about how to get the most out of basic web technologies, before adding more complex scripts and functionalities. This way you'll always have a solid foundation to fall back on, once complexity is added to the project.
@@ -22,3 +24,5 @@ To see how I'll implement progressive enhancement in my dating app feature, see 
 Ontwikkelen met progressive enhancement · Fronteers. (n.d.). Retrieved February 25, 2020, from https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
 
 Progressive Enhancement: What It Is, And How To Use It? (2009, April 22). Retrieved from https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+Tse, T. (2017, February 15). What is Progressive Enhancement and Why Should You Care? Retrieved from https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
