@@ -11,7 +11,7 @@ An example of where this could be useful, is if you want to create multiple obje
 
 I could use prototypes by working with JavaScript classes to create users. Every user has to have a specific set of properties like name, age, description, profilepicture, and likeStatus etc. The JS 'user' class/constructor will create a prototype, that serves as a blueprint for every new user object.
 
-![user-class](https://user-images.githubusercontent.com/57796369/79120981-877d7780-7d94-11ea-93c4-a837d5b77a41.png)
+![classes-prototype](https://user-images.githubusercontent.com/57796369/79121138-e3480080-7d94-11ea-9ec5-45632d56a519.PNG)
 
 ### Sources
 * The Coding Train. (2017, February 22). 9.19: Prototypes in Javascript - p5.js Tutorial [Video file]. Retrieved from https://www.youtube.com/watch?v=hS_WqkyUah8
