@@ -14,11 +14,10 @@ The browse page displays all people available for browsing and (dis)liking. If o
 * Like and dislike buttons become round and get a background-color & dropshadow, and will be places at the bottom edge of the profile picture. The background-color becomes brighter for .3 seconds after the button is clicked.
 * Main navigation becomes fixed at the bottom of the page.
 * The main gets some padding, so there will be some distance between all elements and the edge of the page.
+* The current page is highlighted in the navbar.
 
 ### Adding JavaScript
 * The user cards are now 'stacked', like a pile of cards IRL. After the user clicks like or dislike on a specific person, their details disappear and get replaced with the next person's details.
-* The current page is highlighted in the navbar.
-
 
 # Profilepage
 ### HTML only
