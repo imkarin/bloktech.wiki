@@ -1,5 +1,8 @@
+## Repository
+I made the front end code in a separate repository: [fe-assessment-2](https://github.com/KarinMeijvogel/fe-assessment-2). Here, you'll also find a link to the prototype in the readme.
+
 ## Week 1
-* [Research: progressive enhancement](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-progressive-enhancement)
+* **[Research: progressive enhancement](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-progressive-enhancement)**
 * [HTML/CSS/JavaScript breakdown](https://github.com/KarinMeijvogel/bloktech/wiki/Breakdown)
 * [Estimated workload](https://github.com/KarinMeijvogel/bloktech/wiki/Estimated-Workload-(FE))
 * [Excercise: Elements by tag name](https://github.com/KarinMeijvogel/bloktech/tree/master/homework_excercises/week1/FE1homework)
@@ -14,13 +17,13 @@
 
 ## Week 3
 * Finished frontend's HTML/CSS. Started working on JS enhancements.
-* [Research: looping & higher order functions](https://github.com/KarinMeijvogel/bloktech/wiki/Looping-&-Higher-Order-functions)
+* **[Research: looping & higher order functions](https://github.com/KarinMeijvogel/bloktech/wiki/Looping-&-Higher-Order-functions)**
 
 
 ## Week 4
 * Continued working on progressive enhancements of app.
-* [Research: Prototypes](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Prototypes)
-* [Research: Context, hoisting, scopes and closures](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures)
+* **[Research: Prototypes](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Prototypes)**
+* **[Research: Context, hoisting, scopes and closures](https://github.com/KarinMeijvogel/bloktech/wiki/Research:-Context,-hoisting,-scopes-and-closures)**
 
 
 ## Week 5
